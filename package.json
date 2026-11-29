@@ -21,6 +21,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/nunito-sans": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "detect-libc": "^2.1.2",
