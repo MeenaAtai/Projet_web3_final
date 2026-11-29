@@ -1,4 +1,4 @@
-# Skt : enfants de la lumière
+# Sky : enfants de la lumière
 
 URL du site en ligne (GitHub Pages) :
 
