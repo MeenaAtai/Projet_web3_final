@@ -1,9 +1,86 @@
 @import "tailwindcss";
-@plugin "daisyui";
 @import "@fontsource/cormorant-garamond/400.css";
 @import "@fontsource/nunito-sans/400.css";
 
+/* DAISYUI THEMES */
+@plugin "daisyui" {
+  themes: light --default, night --prefersdark;
+}
+
+/* FONTS */
 @theme {
   --font-display: "cormorant-garamond", serif;
   --font-sans: "nunito-sans", sans-serif;
+}
+
+/* LIGHT THEME */
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: oklch(98.1% 0.013 233.743);
+  --color-base-200: #DCECF5;
+  --color-base-300: #C9DFEC;
+  --color-base-content: #34465C;
+  --color-primary: #A9D4E8;
+  --color-primary-content: #151827;
+  --color-secondary: #8FAF91;
+  --color-secondary-content: #F0EDF9;
+  --color-accent: #B2A2D1;
+  --color-accent-content: #302719;
+  --color-neutral: #405267;
+  --color-neutral-content: #E5E2ED;
+  --color-info: #82BDD9;
+  --color-info-content: #18263C;
+  --color-success: #91B99A;
+  --color-success-content: #1C302C;
+  --color-warning: #E8D09A;
+  --color-warning-content: #392D1D;
+  --color-error: #DDAFC0;
+  --color-error-content: #351E2B;
+  --radius-selector: 1rem;
+  --radius-field: 0.5rem;
+  --radius-box: 1rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+/* NIGHT THEME */
+@plugin "daisyui/theme" {
+  name: "night";
+  default: false;
+  prefersdark: true;
+  color-scheme: "dark";
+  --color-base-100: #151827;
+  --color-base-200: #20243A;
+  --color-base-300: #30364F;
+  --color-base-content: #E5E2ED;
+  --color-primary: #91A9D9;
+  --color-primary-content: #151827;
+  --color-secondary: #7776A8;
+  --color-secondary-content: #f9f7ff;
+  --color-accent: #C5A477;
+  --color-accent-content: #302719;
+  --color-neutral: #303348;
+  --color-neutral-content: #E5E2ED;
+  --color-info: #80BDE5;
+  --color-info-content: #18263C;
+  --color-success: #91B8AA;
+  --color-success-content: #1C302C;
+  --color-warning: #D9BD83;
+  --color-warning-content: #392D1D;
+  --color-error: #CD899D;
+  --color-error-content: #351E2B;
+  --radius-selector: 1rem;
+  --radius-field: 0.5rem;
+  --radius-box: 1rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
 }
