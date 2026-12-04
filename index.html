@@ -12,9 +12,9 @@
     <script type="module" src="/src/main.js"></script>
 
     <!-- header -->
-    <header class="sticky top-0 z-30 bg-base-100">
+    <header class="sticky top-0 z-30">
       <!-- navbar -->
-      <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar shadow-sm bg-base-300">
         <div class="navbar-start">
           <div class="dropdown">
             <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -45,11 +45,7 @@
             </ul>
           </div>
 
-          <img
-            src="./src/assets/images/SkyLogo4000x4000_WhiteOL.png"
-            alt="logo"
-            class="w-32 h-32"
-          />
+          <img src="./src/assets/images/SkyLogo4000x4000_WhiteOL.png" alt="logo" class="w-32 h-32"/>
         </div>
 
         <div class="navbar-center hidden lg:flex">
@@ -99,17 +95,18 @@
       <!-- hero -->
       <div class="hero min-h-screen">
         <img
-          src="./src/assets/images/iOS & Android Screens/2_Prairie008.png"
+          src="./src/assets/images/2_Prairie008.png"
           alt="image-hero"
         />
         <div class="hero-overlay"></div>
         <div class="hero-content text-neutral-content text-center">
           <div class="max-w-md">
-            <h1 class="mb-5 text-5xl font-bold">Sky</h1>
+            <img src="./src/assets/images/SkyLogo4000x4000_WhiteOL.png" alt="logo" class="mb-5 text-5xl font-bold"/>
             <p class="mb-5">
-              Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda
-              excepturi exercitationem quasi. In deleniti eaque aut repudiandae
-              et a id nisi.
+              Venez découvrir le jeu Sky: Children of the Light, 
+              un jeu d'aventure et d'exploration développé par thatgamecompany. 
+              Explorez des paysages magnifiques, résolvez des énigmes et connectez-vous avec d'autres joueurs 
+              dans ce monde enchanteur.
             </p>
             <button class="btn btn-primary">Jouer</button>
           </div>
@@ -120,6 +117,7 @@
       <section id="lancement" class="py-20 px-6">
         <div class="container mx-auto">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
             <!-- Date de sortie -->
             <div class="card bg-base-200 shadow-md">
               <div class="card-body">
@@ -142,14 +140,14 @@
               </div>
             </div>
 
+            <!-- Widget Steam -->
             <div class="steam-widget-container">
-          <iframe
-            src="https://store.steampowered.com/widget/2325290/"
-            frameborder="0"
-            width="646"
-            height="190"
-          ></iframe>
-        </div>
+              <iframe src="https://store.steampowered.com/widget/2325290/"
+                frameborder="0"
+                width="646"
+                height="190">
+              </iframe>
+            </div>
           </div>
         </div>
       </section>
