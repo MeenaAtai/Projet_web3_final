@@ -19,10 +19,10 @@
   default: true;
   prefersdark: false;
   color-scheme: "light";
-  --color-base-100: oklch(98.1% 0.013 233.743);
-  --color-base-200: #DCECF5;
-  --color-base-300: #C9DFEC;
-  --color-base-content: #34465C;
+  --color-base-100: #D9ECF8;
+  --color-base-200: #8FC4E8;
+  --color-base-300: #B9DDF5;
+  --color-base-content: #263D50;
   --color-primary: #A9D4E8;
   --color-primary-content: #151827;
   --color-secondary: #8FAF91;

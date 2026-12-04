@@ -1,16 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/AppIcon_07_Belonging7.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>projet-web3-final</title>
   </head>
-  <body>
+
+  <body class="bg-base-200">
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
 
-    <header>
+    <!-- header -->
+    <header class="sticky top-0 z-30 bg-base-100">
       <!-- navbar -->
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
@@ -62,7 +64,7 @@
           <!-- theme-controller utilisant un "swap" -->
           <label class="swap swap-rotate">
             <!-- this hidden checkbox controls the state -->
-            <input type="checkbox" class="theme-controller" value="synthwave" />
+            <input type="checkbox" class="theme-controller" value="night" />
 
             <!-- sun icon -->
             <svg
@@ -93,7 +95,9 @@
       </div>
     </header>
 
-    <main></main>
+    <main>
+      <title></title>
+    </main>
 
     <footer
       class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10"
