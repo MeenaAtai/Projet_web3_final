@@ -90,7 +90,7 @@
           </label>
 
           <!-- bouton -->
-          <a class="btn">Button</a>
+          <a class="btn">musique</a>
         </div>
       </div>
     </header>
@@ -98,23 +98,46 @@
     <main class="flex-1 w-full flex items-center justify-center py-10">
       <!-- formulaire -->
       <h1 class="font-display">Contacter nous</h1>
-      <form id="formulaire-contact" class="flex flex-col items-center justify-center gap-4 p-4">
-        <fieldset class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4" id="formulaire-contact">
+      <form
+        id="formulaire-contact"
+        class="flex flex-col items-center justify-center gap-4 p-4"
+      >
+        <fieldset
+          class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
+          id="formulaire-contact"
+        >
           <legend class="fieldset-legend">Contact</legend>
 
           <label class="floating-label">
             <span>Courriel</span>
-            <input name="courriel" type="email" placeholder="Courriel" class="input w-full" required>
+            <input
+              name="courriel"
+              type="email"
+              placeholder="Courriel"
+              class="input w-full"
+              required
+            />
           </label>
 
           <label class="floating-label">
             <span>Sujet</span>
-            <input name="sujet" type="text" placeholder="Sujet" class="input w-full" required>
+            <input
+              name="sujet"
+              type="text"
+              placeholder="Sujet"
+              class="input w-full"
+              required
+            />
           </label>
 
           <label class="floating-label">
             <span>Message</span>
-            <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+            <textarea
+              name="message"
+              placeholder="Message"
+              class="textarea w-full"
+              required
+            ></textarea>
           </label>
 
           <button type="submit" class="btn btn-neutral mt-4">Envoyer</button>
@@ -124,14 +147,27 @@
     </main>
 
     <!-- footer -->
-    <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+    <footer
+      class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10"
+    >
       <aside>
-        <img src="./src/assets/images/thatgamecompanylogo.png" alt="company-logo" class="w-24 h-24">
+        <div class="flex gap-4">
+          <img
+            src="./src/assets/images/thatgamecompanylogo.png"
+            alt="company-logo"
+            class="w-24 h-24"
+          />
+          <img
+            src="./src/assets/images/Logomo_1400.png"
+            alt="company-logo"
+            class="h-27.5"
+          />
+        </div>
         <p>
           Projet étudiant réalisé par Meena Atai.
           <br />
           Techniques d'intégration multimédia, Collège Montmorency.
-          <br/>
+          <br />
           Non affilié aux titulaires des droits.
         </p>
       </aside>
