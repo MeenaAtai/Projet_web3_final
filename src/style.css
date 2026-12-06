@@ -9,8 +9,8 @@
 
 /* FONTS */
 @theme {
-  --font-display: "cormorant-garamond", serif;
-  --font-sans: "nunito-sans", sans-serif;
+  --font-display: "cormorant garamond", serif;
+  --font-sans: "Nunito Sans", sans-serif;
 }
 
 /* LIGHT THEME */

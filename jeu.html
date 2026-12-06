@@ -39,16 +39,16 @@
               tabindex="-1"
               class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <li><a href="./index.html">menu</a></li>
-              <li><a href="./jeu.html">jeu</a></li>
-              <li><a href="./contact.html">contact</a></li>
+              <li class="text-sans"><a href="./index.html">menu</a></li>
+              <li class="text-sans"><a href="./jeu.html">jeu</a></li>
+              <li class="text-sans"><a href="./contact.html">contact</a></li>
             </ul>
           </div>
 
           <img
             src="./src/assets/images/SkyLogo4000x4000_WhiteOL.png"
             alt="logo"
-            class="w-32 h-32"
+            class="w-16 h-16"
           />
         </div>
 
@@ -96,7 +96,353 @@
     </header>
 
     <main>
-      <div></div>
+      <section>
+
+      </section>
+
+      <!-- Concept et univers -->
+      <section id="univers" class="px-6 py-24 md:px-16 lg:px-28">
+        <div class="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
+          <div class="space-y-6">
+            <p
+              class="font-sans text-sm uppercase tracking-[0.3em] text-primary"
+            >
+              01 — L'univers
+            </p>
+
+            <h2 class="font-display text-5xl md:text-6xl">
+              Un royaume rempli de lumière
+            </h2>
+
+            <p class="font-sans leading-relaxed opacity-80">
+              Sky est un jeu d'aventure contemplatif dans lequel vous incarnez
+              un Enfant de la Lumière. Dans un vaste royaume céleste, vous
+              partez à la découverte de paysages extraordinaires, de
+              civilisations oubliées et d'esprits anciens.
+            </p>
+
+            <p class="font-sans leading-relaxed opacity-80">
+              En explorant ce monde, vous récoltez de la lumière, développez vos
+              capacités de vol et rencontrez d'autres voyageurs. Chaque
+              découverte vous rapproche des étoiles.
+            </p>
+
+            <div class="flex flex-wrap gap-2 pt-3">
+              <span class="badge badge-outline p-3">Exploration</span>
+              <span class="badge badge-outline p-3">Aventure</span>
+              <span class="badge badge-outline p-3">Coopération</span>
+              <span class="badge badge-outline p-3">Fantaisie</span>
+            </div>
+          </div>
+
+          <div class="relative">
+            <img
+              src="./src/assets/images/2_Prairie008.png"
+              alt="Paysage céleste de Sky"
+              class="aspect-4/5 w-full rounded-2xl object-cover shadow-xl"
+            />
+
+            <div class="absolute bottom-5 left-5 right-5 rounded-xl border border-white/30 bg-white/20 p-5 text-white backdrop-blur-xl">
+              <p class="font-display text-3xl">Suivez la lumière.</p>
+              <p class="font-sans text-sm opacity-90">
+                Chaque étoile raconte une histoire.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parcours du joueur -->
+      <section id="parcours" class="bg-base-200 px-6 py-24 md:px-16">
+        <div class="mx-auto max-w-7xl">
+          <div class="mb-14 text-center">
+            <p
+              class="font-sans text-sm uppercase tracking-[0.3em] text-primary"
+            >
+              02 — Le voyage
+            </p>
+
+            <h2 class="mt-3 font-display text-5xl md:text-6xl">
+              Un voyage à travers les royaumes
+            </h2>
+
+            <p class="mx-auto mt-5 max-w-2xl font-sans opacity-70">
+              Chaque royaume possède son atmosphère, ses paysages et ses propres
+              mystères à découvrir.
+            </p>
+          </div>
+
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Zone 1 -->
+            <article class="card overflow-hidden bg-base-100 shadow-lg">
+              <figure>
+                <img
+                  src="./src/assets/images/2_Prairie008.png"
+                  alt="Île de l'Aurore"
+                  class="h-64 w-full object-cover"
+                />
+              </figure>
+              <div class="card-body">
+                <p class="text-xs uppercase tracking-widest text-primary">
+                  01 — Le commencement
+                </p>
+                <h3 class="card-title font-display text-3xl">
+                  Île de l'Aurore
+                </h3>
+                <p class="font-sans text-sm opacity-70">
+                  Le point de départ de votre aventure. Apprenez à explorer le
+                  royaume et découvrez vos premières ailes.
+                </p>
+              </div>
+            </article>
+
+            <!-- Zone 2 -->
+            <article class="card overflow-hidden bg-base-100 shadow-lg">
+              <figure>
+                <img
+                  src="./src/assets/images/prairie.png"
+                  alt="Prairie diurne"
+                  class="h-64 w-full object-cover"
+                />
+              </figure>
+              <div class="card-body">
+                <p class="text-xs uppercase tracking-widest text-primary">
+                  02 — La découverte
+                </p>
+                <h3 class="card-title font-display text-3xl">Prairie diurne</h3>
+                <p class="font-sans text-sm opacity-70">
+                  Un vaste paysage lumineux où les nuages, les îles flottantes
+                  et la nature vous invitent à explorer.
+                </p>
+              </div>
+            </article>
+
+            <!-- Zone 3 -->
+            <article class="card overflow-hidden bg-base-100 shadow-lg">
+              <figure>
+                <img
+                  src="./src/assets/images/forest.png"
+                  alt="Forêt cachée"
+                  class="h-64 w-full object-cover"
+                />
+              </figure>
+              <div class="card-body">
+                <p class="text-xs uppercase tracking-widest text-primary">
+                  03 — Le mystère
+                </p>
+                <h3 class="card-title font-display text-3xl">Forêt cachée</h3>
+                <p class="font-sans text-sm opacity-70">
+                  Une forêt mystérieuse où la pluie menace votre lumière et où
+                  chaque recoin cache des secrets.
+                </p>
+              </div>
+            </article>
+
+            <!-- Zone 4 -->
+            <article class="card overflow-hidden bg-base-100 shadow-lg">
+              <figure>
+                <img
+                  src="./src/assets/images/valley.png"
+                  alt="Vallée du Triomphe"
+                  class="h-64 w-full object-cover"
+                />
+              </figure>
+              <div class="card-body">
+                <p class="text-xs uppercase tracking-widest text-primary">
+                  04 — Le mouvement
+                </p>
+                <h3 class="card-title font-display text-3xl">
+                  Vallée du Triomphe
+                </h3>
+                <p class="font-sans text-sm opacity-70">
+                  Des montagnes enneigées et des pistes glacées vous attendent
+                  dans ce royaume dynamique.
+                </p>
+              </div>
+            </article>
+
+            <!-- Zone 5 -->
+            <article class="card overflow-hidden bg-base-100 shadow-lg">
+              <figure>
+                <img
+                  src="./src/assets/images/wasteland.png"
+                  alt="Terres désolées"
+                  class="h-64 w-full object-cover"
+                />
+              </figure>
+              <div class="card-body">
+                <p class="text-xs uppercase tracking-widest text-primary">
+                  05 — Le danger
+                </p>
+                <h3 class="card-title font-display text-3xl">
+                  Terres désolées
+                </h3>
+                <p class="font-sans text-sm opacity-70">
+                  Un territoire sombre et abandonné où les dangers rendent votre
+                  progression plus difficile.
+                </p>
+              </div>
+            </article>
+
+            <!-- Zone 6 -->
+            <article class="card overflow-hidden bg-base-100 shadow-lg">
+              <figure>
+                <img
+                  src="./src/assets/images/vault.png"
+                  alt="Voûte du savoir"
+                  class="h-64 w-full object-cover"
+                />
+              </figure>
+              <div class="card-body">
+                <p class="text-xs uppercase tracking-widest text-primary">
+                  06 — La connaissance
+                </p>
+                <h3 class="card-title font-display text-3xl">
+                  Voûte du savoir
+                </h3>
+                <p class="font-sans text-sm opacity-70">
+                  Un royaume céleste rempli de souvenirs, d'étoiles et de
+                  connaissances anciennes.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contrôles -->
+      <section
+        id="controles"
+        class="relative overflow-hidden px-6 py-24 md:px-16"
+      >
+        <div class="mx-auto max-w-5xl">
+          <div class="mb-14 text-center">
+            <p
+              class="font-sans text-sm uppercase tracking-[0.3em] text-primary"
+            >
+              03 — Les commandes
+            </p>
+
+            <h2 class="mt-3 font-display text-5xl md:text-6xl">
+              Prenez votre envol
+            </h2>
+
+            <p class="mx-auto mt-5 max-w-xl font-sans opacity-70">
+              Quelques commandes essentielles pour vous déplacer, communiquer et
+              explorer le royaume.
+            </p>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div
+              class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
+            >
+              <div class="mb-5 flex items-center gap-3">
+                <kbd class="kbd kbd-lg">W</kbd>
+                <kbd class="kbd kbd-lg">A</kbd>
+                <kbd class="kbd kbd-lg">S</kbd>
+                <kbd class="kbd kbd-lg">D</kbd>
+              </div>
+              <h3 class="font-display text-2xl">Déplacement</h3>
+              <p class="mt-2 font-sans text-sm opacity-70">
+                Déplacez votre personnage dans toutes les directions.
+              </p>
+            </div>
+
+            <div
+              class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
+            >
+              <div class="mb-5">
+                <kbd class="kbd kbd-lg">ESPACE</kbd>
+              </div>
+              <h3 class="font-display text-2xl">Saut et vol</h3>
+              <p class="mt-2 font-sans text-sm opacity-70">
+                Sautez et prenez votre envol pour parcourir le ciel.
+              </p>
+            </div>
+
+            <div
+              class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
+            >
+              <div class="mb-5">
+                <kbd class="kbd kbd-lg">E</kbd>
+              </div>
+              <h3 class="font-display text-2xl">Interaction</h3>
+              <p class="mt-2 font-sans text-sm opacity-70">
+                Interagissez avec les éléments et les esprits.
+              </p>
+            </div>
+
+            <div
+              class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
+            >
+              <div class="mb-5">
+                <kbd class="kbd kbd-lg">C</kbd>
+              </div>
+              <h3 class="font-display text-2xl">Appel</h3>
+              <p class="mt-2 font-sans text-sm opacity-70">
+                Émettez un appel pour communiquer avec les autres voyageurs.
+              </p>
+            </div>
+
+            <div
+              class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
+            >
+              <div class="mb-5">
+                <kbd class="kbd kbd-lg">ESC</kbd>
+              </div>
+              <h3 class="font-display text-2xl">Menu</h3>
+              <p class="mt-2 font-sans text-sm opacity-70">
+                Accédez aux options et aux paramètres du jeu.
+              </p>
+            </div>
+
+            <div
+              class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
+            >
+              <div class="mb-5">
+                <kbd class="kbd kbd-lg">SOURIS</kbd>
+              </div>
+              <h3 class="font-display text-2xl">Caméra</h3>
+              <p class="mt-2 font-sans text-sm opacity-70">
+                Orientez votre regard et admirez les paysages.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conclusion -->
+      <section class="hero min-h-[65vh] relative">
+        <img
+          src="./src/assets/images/2_Prairie008.png"
+          alt="Paysage de Sky au coucher du soleil"
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+
+        <div class="hero-overlay bg-black/40"></div>
+
+        <div class="hero-content relative z-10 text-center text-white">
+          <div class="max-w-2xl space-y-5">
+            <p class="font-sans text-sm uppercase tracking-[0.3em]">
+              Votre aventure commence ici
+            </p>
+
+            <h2 class="font-display text-6xl md:text-7xl">
+              Suivez les étoiles.
+            </h2>
+
+            <p class="font-sans opacity-90">
+              Explorez, découvrez et partagez la lumière. Le royaume n'attend
+              que vous.
+            </p>
+
+            <a href="index.html" class="btn btn-primary rounded-full px-8">
+              Retour à l'accueil
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer
