@@ -37,11 +37,11 @@
 
             <ul
               tabindex="-1"
-              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow gap-5"
             >
-              <li class="text-sans"><a href="./index.html">menu</a></li>
-              <li class="text-sans"><a href="./jeu.html">jeu</a></li>
-              <li class="text-sans"><a href="./contact.html">contact</a></li>
+              <li class="text-sans"><a href="./index.html">Accueil</a></li>
+              <li class="text-sans"><a href="./jeu.html">Jeu</a></li>
+              <li class="text-sans bg-primary rounded-lg"><a href="./contact.html">Contact</a></li>
             </ul>
           </div>
 
@@ -53,10 +53,10 @@
         </div>
 
         <div class="navbar-center hidden lg:flex">
-          <ul class="menu menu-horizontal px-1">
-            <li class="text-sans"><a href="./index.html">menu</a></li>
-            <li class="text-sans"><a href="./jeu.html">jeu</a></li>
-            <li class="text-sans"><a href="./contact.html">contact</a></li>
+          <ul class="menu menu-horizontal px-1 gap-5">
+            <li class="text-display"><a href="./index.html">Accueil</a></li>
+            <li class="text-sans"><a href="./jeu.html">Jeu</a></li>
+            <li class="text-sans bg-primary rounded-lg"><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
 
@@ -95,55 +95,123 @@
       </div>
     </header>
 
-    <main class="flex-1 w-full flex items-center justify-center py-10">
-      <!-- formulaire -->
-      <h1 class="font-display">Contacter nous</h1>
-      <form
-        id="formulaire-contact"
-        class="flex flex-col items-center justify-center gap-4 p-4"
-      >
-        <fieldset
-          class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
-          id="formulaire-contact"
+    <main class="relative flex min-h-screen items-center justify-center overflow-hidden px-6 py-32">
+
+      <!-- Image d'arrière-plan -->
+      <img
+        src="./src/assets/images/iOS & Android Screens/AP2.png"
+        alt="gif"
+        class="absolute inset-0 h-full w-full object-cover"
+      />
+
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-linear-to-b from-black/20 via-black/30 to-black/50"></div>
+
+      <!-- Contenu -->
+      <div class="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-12 lg:grid-cols-2">
+
+        <!-- Présentation -->
+        <section class="space-y-6 text-white">
+
+          <p class="font-sans text-sm uppercase tracking-[0.4em]">
+            Restons en contact
+          </p>
+
+          <h1 class="font-display text-6xl md:text-7xl">
+            Un message dans les étoiles.
+          </h1>
+
+          <p class="max-w-lg font-sans leading-relaxed text-white/85">
+            Une question, une suggestion ou simplement envie de partager
+            votre expérience ? Nous serions ravis de vous lire.
+          </p>
+
+          <div class="h-px w-24 bg-white/60"></div>
+
+          <p class="font-display text-2xl italic text-white/90">
+            Chaque rencontre commence par un premier message.
+          </p>
+
+        </section>
+
+        <!-- Formulaire -->
+        <section
+          class="rounded-3xl border border-white/40 bg-white/20 p-6 shadow-2xl backdrop-blur-2xl md:p-10"
         >
-          <legend class="fieldset-legend">Contact</legend>
 
-          <label class="floating-label">
-            <span>Courriel</span>
-            <input
-              name="courriel"
-              type="email"
-              placeholder="Courriel"
-              class="input w-full"
-              required
-            />
-          </label>
+          <div class="mb-8 space-y-2 text-white">
+            <p class="font-sans text-xs uppercase tracking-[0.3em]">
+              Votre voix compte
+            </p>
 
-          <label class="floating-label">
-            <span>Sujet</span>
-            <input
-              name="sujet"
-              type="text"
-              placeholder="Sujet"
-              class="input w-full"
-              required
-            />
-          </label>
+            <h2 class="font-display text-4xl">
+              Contactez-nous
+            </h2>
 
-          <label class="floating-label">
-            <span>Message</span>
-            <textarea
-              name="message"
-              placeholder="Message"
-              class="textarea w-full"
-              required
-            ></textarea>
-          </label>
+            <p class="font-sans text-sm text-white/80">
+              Remplissez le formulaire ci-dessous.
+            </p>
+          </div>
 
-          <button type="submit" class="btn btn-neutral mt-4">Envoyer</button>
-          <div id="retour-envoi" role="alert"></div>
-        </fieldset>
-      </form>
+          <form
+            id="formulaire-contact"
+            class="flex flex-col gap-5"
+          >
+
+            <!-- Courriel -->
+            <label class="floating-label">
+              <span>Courriel</span>
+              <input
+                name="courriel"
+                type="email"
+                placeholder="exemple@courriel.com"
+                class="input w-full border-white/40 bg-white/80 text-base-content"
+                required
+              />
+            </label>
+
+            <!-- Sujet -->
+            <label class="floating-label">
+              <span>Sujet</span>
+              <input
+                name="sujet"
+                type="text"
+                placeholder="Sujet de votre message"
+                class="input w-full border-white/40 bg-white/80 text-base-content"
+                required
+              />
+            </label>
+
+            <!-- Message -->
+            <label class="floating-label">
+              <span>Message</span>
+              <textarea
+                name="message"
+                placeholder="Écrivez votre message..."
+                class="textarea min-h-36 w-full border-white/40 bg-white/80 text-base-content"
+                required
+              ></textarea>
+            </label>
+
+            <!-- Bouton -->
+            <button
+              type="submit"
+              class="btn btn-primary mt-2 w-full rounded-full"
+            >
+              Envoyer
+            </button>
+
+            <!-- Retour d'envoi -->
+            <div
+              id="retour-envoi"
+              role="alert"
+              class="text-center text-sm text-white"
+            ></div>
+
+          </form>
+        </section>
+
+      </div>
     </main>
 
     <!-- footer -->
