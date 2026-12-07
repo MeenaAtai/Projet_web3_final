@@ -7,14 +7,14 @@
     <title>projet-web3-final</title>
   </head>
 
-  <body class="bg-base-100">
+  <body class="bg-base-100" data-barba="wrapper">
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
 
     <!-- header -->
     <header class="sticky top-0 z-30">
       <!-- navbar -->
-      <div class="navbar shadow-sm bg-base-300/50 backdrop-blur">
+      <div class="navbar shadow-sm bg-base-300/50 backdrop-blur" >
         <div class="navbar-start">
           <div class="dropdown">
             <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -39,24 +39,25 @@
               tabindex="-1"
               class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow gap-5"
             >
-              <li class="text-sans bg-primary text-primary-content rounded-lg"><a href="./index.html">Accueil</a></li>
-              <li class="text-sans"><a href="./jeu.html">Jeu</a></li>
-              <li class="text-sans"><a href="./contact.html">Contact</a></li>
+              <li class="text-sans bg-primary text-primary-content rounded-lg"><a href="./index.html" data-navlink="accueil" class="nav-active">Accueil</a></li>
+              <li class="text-sans"><a href="./jeu.html" data-navlink="jeu" class="nav">Jeu</a></li>
+              <li class="text-sans"><a href="./contact.html" data-navlink="contact" class="nav">Contact</a></li>
             </ul>
           </div>
 
           <img
-            src="./src/assets/images/SkyLogo4000x4000_WhiteOL.png"
+            src="./src/assets/images/SkyLogo4000x4000_WhiteOL.webp"
             alt="logo"
             class="w-16 h-16"
+            loading="lazy"
           />
         </div>
 
         <div class="navbar-center hidden lg:flex">
           <ul class="menu menu-horizontal px-1 gap-5">
-            <li class="text-sans bg-primary text-primary-content rounded-lg"><a href="./index.html">Accueil</a></li>
-            <li class="text-sans"><a href="./jeu.html">Jeu</a></li>
-            <li class="text-sans"><a href="./contact.html">Contact</a></li>
+            <li class="text-sans bg-primary text-primary-content rounded-lg"><a href="./index.html" data-navlink="accueil" class="nav-active">Accueil</a></li>
+            <li class="text-sans"><a href="./jeu.html" data-navlink="jeu" class="nav">Jeu</a></li>
+            <li class="text-sans"><a href="./contact.html" data-navlink="contact" class="nav">Contact</a></li>
           </ul>
         </div>
 
@@ -95,7 +96,7 @@
       </div>
     </header>
 
-    <main>
+    <main data-barba="container" data-barba-namespace="accueil">
       <!-- hero -->
       <div class="hero min-h-screen">
         <img src="./src/assets/images/2_Prairie008.avif" alt="image-hero" loading="lazy" />
