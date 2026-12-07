@@ -102,12 +102,15 @@
     <main
       class="relative flex min-h-screen items-center justify-center overflow-hidden px-6 py-32"
     >
-      <!-- Image d'arrière-plan -->
-      <img
-        src="./src/assets/images/iOS & Android Screens/AP2.png"
+      <!-- video d'arrière-plan -->
+      <video
+        src="./src/assets/videos/sky_contact_background.mp4"
         alt="gif"
         class="absolute inset-0 h-full w-full object-cover"
-      />
+        autoplay
+        muted
+        loop
+      ></video>
 
       <!-- Overlay -->
       <div
@@ -196,17 +199,19 @@
       <aside>
         <div class="flex gap-4">
           <img
-            src="./src/assets/images/thatgamecompanylogo.png"
+            src="./src/assets/images/thatgamecompanylogo.webp"
             alt="company-logo"
             class="w-24 h-24"
+            loading="lazy"
           />
           <img
-            src="./src/assets/images/Logomo_1400.png"
+            src="./src/assets/images/Logomo_1400.webp"
             alt="company-logo"
             class="h-27.5"
+            loading="lazy"
           />
         </div>
-        <p>
+        <p class="font-sans">
           Projet étudiant réalisé par Meena Atai.
           <br />
           Techniques d'intégration multimédia, Collège Montmorency.
