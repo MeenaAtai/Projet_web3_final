@@ -14,7 +14,7 @@
     <!-- header -->
     <header class="sticky top-0 z-30">
       <!-- navbar -->
-      <div class="navbar shadow-sm bg-base-300">
+      <div class="navbar shadow-sm bg-base-300/50 backdrop-blur">
         <div class="navbar-start">
           <div class="dropdown">
             <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -40,7 +40,9 @@
               class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow gap-5"
             >
               <li class="text-sans"><a href="./index.html">Accueil</a></li>
-              <li class="text-sans bg-primary rounded-lg"><a href="./jeu.html">Jeu</a></li>
+              <li class="text-sans bg-primary text-primary-content rounded-lg">
+                <a href="./jeu.html">Jeu</a>
+              </li>
               <li class="text-sans"><a href="./contact.html">Contact</a></li>
             </ul>
           </div>
@@ -55,7 +57,9 @@
         <div class="navbar-center hidden lg:flex">
           <ul class="menu menu-horizontal px-1 gap-5">
             <li class="text-sans"><a href="./index.html">Accueil</a></li>
-            <li class="text-sans bg-primary rounded-lg"><a href="./jeu.html">Jeu</a></li>
+            <li class="text-sans bg-primary text-primary-content rounded-lg">
+              <a href="./jeu.html">Jeu</a>
+            </li>
             <li class="text-sans"><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
@@ -96,8 +100,6 @@
     </header>
 
     <main>
-      <section></section>
-
       <!-- Concept et univers -->
       <section id="univers" class="px-6 py-24 md:px-16 lg:px-28">
         <div class="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
@@ -304,6 +306,35 @@
                 </p>
               </div>
             </article>
+
+            <!-- Zone 7 : Eden -->
+            <div class="col-span-full flex justify-center pt-16">
+              <article
+                class="card w-full max-w-lg overflow-hidden bg-base-100 shadow-lg"
+              >
+                <figure>
+                  <img
+                    src="./src/assets/images/7_Eden001.png"
+                    alt="Éden, l'œil d'Eden"
+                    class="h-64 w-full object-cover"
+                  />
+                </figure>
+
+                <div class="card-body">
+                  <p class="text-xs uppercase tracking-widest text-primary">
+                    07 — Le sacrifice
+                  </p>
+
+                  <h3 class="card-title font-display text-3xl">Éden</h3>
+
+                  <p class="font-sans text-sm opacity-70">
+                    Le dernier royaume, un lieu mystérieux et dangereux où vous
+                    devrez faire face à votre ultime épreuve et apporter la
+                    lumière.
+                  </p>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
       </section>
