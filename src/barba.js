@@ -3,6 +3,20 @@ import { gsap } from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { gsapAnimations } from "./gsap.js"
 
+const musique = document.querySelector("#musique");
+const boutonSon = document.querySelector("#bouton-son");
+
+// Bouton Musique / Pause
+boutonSon.addEventListener("click", () => {
+  if (musique.paused) {
+    musique.play();
+    boutonSon.textContent = "⏸ Pause";
+  } else {
+    musique.pause();
+    boutonSon.textContent = "▶ Musique";
+  }
+});
+
 barba.init({
   transitions: [{
 
@@ -19,7 +33,7 @@ barba.init({
     after() {
       ScrollTrigger.killAll()
       // Recréer ici les animations de la nouvelle page. Exemple : 
-      document.querySelectorAll("li a").forEach((lien) => {
+      document.querySelectorAll("ul li a").forEach((lien) => {
           lien.classList.toggle(
             "nav-active",
             lien.dataset.navlink === data.next.namespace,
