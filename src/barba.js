@@ -45,7 +45,7 @@ function updateNavbar(namespace) {
 barba.init({
   transitions: [
     {
-      name: "opacity-transition",
+      name: "smooth-transition",
       sync: true,
 
       // Ancienne page
