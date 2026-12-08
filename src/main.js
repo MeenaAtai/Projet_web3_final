@@ -8,3 +8,4 @@ document.querySelector('#app').innerHTML = `
 `
 
 gsapAnimations()
+

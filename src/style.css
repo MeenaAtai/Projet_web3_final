@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "@fontsource/cormorant-garamond/400.css";
 @import "@fontsource/nunito-sans/400.css";
+@import "lucide-static/font/lucide.css";
 
 /* DAISYUI THEMES */
 @plugin "daisyui" {
