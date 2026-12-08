@@ -5,7 +5,6 @@ import { gsapAnimations } from "./gsap.js";
 
 gsap.registerPlugin(ScrollTrigger);
 
-
 // Musique
 const musique = document.querySelector("#musique");
 const boutonSon = document.querySelector("#bouton-son");
@@ -25,7 +24,7 @@ if (musique && boutonSon) {
 
 // Navbar active
 function updateNavbar(namespace) {
-  document.querySelectorAll("[data-navlink]").forEach((lien) => {
+  document.querySelectorAll("nav a").forEach((lien) => {
     const actif = lien.dataset.navlink === namespace;
 
     lien.classList.toggle("nav-active", actif);
@@ -41,42 +40,33 @@ function updateNavbar(namespace) {
 }
 
 // Transitions Barba
-
 barba.init({
   transitions: [
     {
-      name: "smooth-transition",
-      sync: true,
-
-      // Ancienne page
+      // 1. La page actuelle s'efface
       leave(data) {
         return gsap.to(data.current.container, {
           opacity: 0,
-          y: -15,
-          duration: 0.6,
+          y: -20,
+          duration: 0.4,
           ease: "linear",
         });
       },
 
-      // Nouvelle page
+      // 2. La nouvelle page apparaît
       enter(data) {
-        window.scrollTo(0, 0);
+        data.current.container.remove(); // Retire l'ancienne page (sinon elle pousse la nouvelle vers le bas)
+        window.scrollTo(0, 0); // Retourne en haut de la page
 
-        return gsap.fromTo(
-          data.next.container,
-          {
-            opacity: 0,
-            y: 15,
-          },
-          {
-            opacity: 1,
-            y: 0,
-            duration: 0.6,
-            ease: "linear",
-          }
-        );
+        return gsap.from(data.next.container, {
+          opacity: 0,
+          y: 20,
+          duration: 0.4,
+          ease: "linear",
+        });
       },
 
+      // 3. Met à jour la navbar et les animations
       after(data) {
         ScrollTrigger.killAll();
 
@@ -88,4 +78,5 @@ barba.init({
   ],
 });
 
+// Animations initiales
 gsapAnimations();
