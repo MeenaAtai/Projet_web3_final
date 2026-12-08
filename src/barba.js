@@ -22,23 +22,6 @@ if (musique && boutonSon) {
   });
 }
 
-// Navbar active
-function updateNavbar(namespace) {
-  document.querySelectorAll("nav a").forEach((lien) => {
-    const actif = lien.dataset.navlink === namespace;
-
-    lien.classList.toggle("nav-active", actif);
-
-    const parent = lien.closest("li");
-
-    if (parent) {
-      parent.classList.toggle("bg-primary", actif);
-      parent.classList.toggle("text-primary-content", actif);
-      parent.classList.toggle("rounded-lg", actif);
-    }
-  });
-}
-
 // Transitions Barba
 barba.init({
   transitions: [
@@ -68,10 +51,25 @@ barba.init({
 
       // 3. Met à jour la navbar et les animations
       after(data) {
-        ScrollTrigger.killAll();
+        ScrollTrigger.killAll(); // Supprime les anciens ScrollTriggers de la page précédente
 
-        updateNavbar(data.next.namespace);
+        // Met à jour le lien actif de la navbar
+        document.querySelectorAll("nav a").forEach((lien) => { // Sélectionne tous les liens de la navbar
+          const actif = lien.dataset.navlink === data.next.namespace; // Vérifie si le lien correspond à la nouvelle page
 
+          lien.classList.toggle("nav-active", actif); // Ajoute ou retire la classe nav-active selon la page actuelle
+
+          const parent = lien.closest("li"); // Trouve l'élément parent <li> du lien
+          
+          // Vérifie si le parent existe
+          if (parent) {
+            parent.classList.toggle("bg-primary", actif); // Change la couleur d'arrière-plan du lien actif
+            parent.classList.toggle("text-primary-content", actif); // Change la couleur du texte du lien actif
+            parent.classList.toggle("rounded-lg", actif); // Ajoute ou retire les coins arrondis
+          }
+        });
+        
+        // Relance les animations GSAP sur la nouvelle page
         gsapAnimations();
       },
     },
