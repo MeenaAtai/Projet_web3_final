@@ -1,80 +1,107 @@
-import barba from "@barba/core";
-import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { gsapAnimations } from "./gsap.js";
+import barba from "@barba/core";// Importe Barba.js pour gérer les transitions entre les pages
+import { gsap } from "gsap";// Importe GSAP pour créer des animations
+import { ScrollTrigger } from "gsap/ScrollTrigger";// Importe ScrollTrigger pour gérer les animations liées au défilement
+import { gsapAnimations } from "./gsap.js";// Importe les animations personnalisées du fichier gsap.js
 
-gsap.registerPlugin(ScrollTrigger);
 
-// Musique
-const musique = document.querySelector("#musique");
-const boutonSon = document.querySelector("#bouton-son");
+gsap.registerPlugin(ScrollTrigger);// Active le plugin ScrollTrigger dans GSAP
 
-// Bouton Musique / Pause
+
+// MUSIQUE
+const musique = document.querySelector("#musique");// Récupère l'élément audio dans le HTML
+const boutonSon = document.querySelector("#bouton-son");// Récupère le bouton qui contrôle la musique
+
+// Vérifie si les deux éléments existent dans la page
 if (musique && boutonSon) {
-  boutonSon.addEventListener("click", () => {
-    if (musique.paused) {
-      musique.play();
-      boutonSon.innerHTML = '<div class="icon-audio-lines-off"></div>';
+  boutonSon.addEventListener("click", () => { // Détecte un clic sur le bouton
+
+    if (musique.paused) { // Vérifie si la musique est en pause
+      musique.play(); // Lance la musique
+      boutonSon.innerHTML = '<div class="icon-audio-lines-off"></div>'; // Change l'icône du bouton
+
     } else {
-      musique.pause();
-      boutonSon.innerHTML = '<div class="icon-audio-lines"></div>';
+      musique.pause();// Met la musique en pause
+      boutonSon.innerHTML = '<div class="icon-audio-lines"></div>'; // Change l'icône du bouton
     }
   });
 }
 
-// Transitions Barba
+
+// NAVBAR
+function updateNavbar(namespace) { // Fonction qui met à jour le lien actif dans la navbar  
+  document.querySelectorAll("[data-navlink]").forEach((lien) => { // Récupère tous les liens de navigation
+    const actif = lien.dataset.navlink === namespace; // Vérifie si le lien correspond à la page actuelle
+    const parent = lien.closest("li"); // Récupère le <li> qui contient le lien
+    lien.classList.toggle("nav-active", actif); // Ajoute ou retire la classe nav-active
+    
+    if (parent) { // Vérifie si le parent existe
+      parent.classList.toggle("bg-primary", actif); // Ajoute ou retire la couleur de fond
+      parent.classList.toggle("text-primary-content", actif); // Ajoute ou retire la couleur du texte
+      parent.classList.toggle("rounded-lg", actif); // Ajoute ou retire les coins arrondis
+    }
+  });
+}
+
+
+// TRANSITIONS BARBA
+
+// Initialise Barba.js et configure les transitions entre les pages
 barba.init({
-  transitions: [
-    {
-      // 1. La page actuelle s'efface
-      leave(data) {
-        return gsap.to(data.current.container, {
-          opacity: 0,
-          y: -20,
-          duration: 0.4,
-          ease: "linear",
-        });
-      },
 
-      // 2. La nouvelle page apparaît
-      enter(data) {
-        data.current.container.remove(); // Retire l'ancienne page (sinon elle pousse la nouvelle vers le bas)
-        window.scrollTo(0, 0); // Retourne en haut de la page
+  
+  transitions: [{// Définit les transitions utilisées sur le site
 
-        return gsap.from(data.next.container, {
-          opacity: 0,
-          y: 20,
-          duration: 0.4,
-          ease: "linear",
-        });
-      },
+    
+    leave(data) {// Animation de sortie de la page actuelle
 
-      // 3. Met à jour la navbar et les animations
-      after(data) {
-        ScrollTrigger.killAll(); // Supprime les anciens ScrollTriggers de la page précédente
+      
+      return gsap.to(data.current.container, {// Fait disparaître l'ancienne page
 
-        // Met à jour le lien actif de la navbar
-        document.querySelectorAll("nav a").forEach((lien) => { // Sélectionne tous les liens de la navbar
-          const actif = lien.dataset.navlink === data.next.namespace; // Vérifie si le lien correspond à la nouvelle page
-
-          lien.classList.toggle("nav-active", actif); // Ajoute ou retire la classe nav-active selon la page actuelle
-
-          const parent = lien.closest("li"); // Trouve l'élément parent <li> du lien
-          
-          // Vérifie si le parent existe
-          if (parent) {
-            parent.classList.toggle("bg-primary", actif); // Change la couleur d'arrière-plan du lien actif
-            parent.classList.toggle("text-primary-content", actif); // Change la couleur du texte du lien actif
-            parent.classList.toggle("rounded-lg", actif); // Ajoute ou retire les coins arrondis
-          }
-        });
         
-        // Relance les animations GSAP sur la nouvelle page
-        gsapAnimations();
-      },
+        opacity: 0,// Rend la page transparente
+
+        
+        y: -20,// Déplace légèrement la page vers le haut
+
+        
+        duration: 0.4,// Durée de l'animation en secondes
+      });
     },
-  ],
+
+    // Animation d'entrée de la nouvelle page
+    enter(data) {
+
+      
+      window.scrollTo(0, 0);// Replace la page en haut
+
+      
+      return gsap.from(data.next.container, {// Fait apparaître la nouvelle page
+
+        // Commence avec une transparence de 0
+        opacity: 0,
+
+        // Commence légèrement plus bas
+        y: 20,
+
+        // Durée de l'animation en secondes
+        duration: 0.4,
+      });
+    },
+
+    // Fonction exécutée après la transition
+    after(data) {
+
+      // Supprime les anciens ScrollTriggers
+      ScrollTrigger.killAll();
+
+      // Met à jour le lien actif de la navbar
+      updateNavbar(data.next.namespace);
+
+      // Relance les animations de la nouvelle page
+      gsapAnimations();
+    },
+  }],
 });
 
-// Animations initiales
+// Lance les animations GSAP au chargement initial du site
 gsapAnimations();
