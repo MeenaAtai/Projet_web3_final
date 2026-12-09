@@ -16,11 +16,11 @@ if (musique && boutonSon) {
 
     if (musique.paused) { // Vérifie si la musique est en pause
       musique.play(); // Lance la musique
-      boutonSon.innerHTML = '<div class="icon-audio-lines-off"></div>'; // Change l'icône du bouton
+      boutonSon.innerHTML = '<div class="icon-audio-lines"></div>'; // Change l'icône du bouton
 
     } else {
       musique.pause(); // Met la musique en pause
-      boutonSon.innerHTML = '<div class="icon-audio-lines"></div>'; // Change l'icône du bouton
+      boutonSon.innerHTML = '<div class="icon-audio-lines-off"></div>'; // Change l'icône du bouton
     }
   });
 }
