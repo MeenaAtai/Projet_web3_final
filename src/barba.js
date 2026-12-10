@@ -3,6 +3,7 @@ import { gsap } from "gsap"; // Importe GSAP pour créer des animations
 import { ScrollTrigger } from "gsap/ScrollTrigger"; // Importe ScrollTrigger pour gérer les animations liées au défilement
 import { gsapAnimations } from "./gsap.js"; // Importe les animations personnalisées du fichier gsap.js
 
+
 gsap.registerPlugin(ScrollTrigger); // Active le plugin ScrollTrigger dans GSAP
 
 
@@ -16,11 +17,8 @@ if (musique && boutonSon) {
 
     if (musique.paused) { // Vérifie si la musique est en pause
       musique.play(); // Lance la musique
-      boutonSon.innerHTML = '<div class="icon-audio-lines"></div>'; // Change l'icône du bouton
-
     } else {
       musique.pause(); // Met la musique en pause
-      boutonSon.innerHTML = '<div class="icon-audio-lines-off"></div>'; // Change l'icône du bouton
     }
   });
 }
@@ -49,6 +47,7 @@ if (initialContainer) { // Vérifie si le conteneur existe
 
 
 // TRANSITIONS BARBA
+
 
 // Initialise Barba.js et configure les transitions entre les pages
 barba.init({
@@ -90,6 +89,13 @@ barba.init({
         // Durée de l'animation en secondes
         duration: 0.4,
       });
+
+      // Supprime l'ancienne page
+      data.current.container.remove();
+
+      // Initialise les animations de la nouvelle page
+      gsapAnimations();
+
     },
 
     // Fonction exécutée après la transition

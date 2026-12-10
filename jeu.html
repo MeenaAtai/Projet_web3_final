@@ -95,7 +95,21 @@
           </label>
 
           <!-- bouton musique-->
-          <a id="bouton-son" class="btn"><div class="icon-audio-lines-off"></div></a>
+          <a id="bouton-son" class="btn">
+            <svg width="22" height="22" fill="none" viewBox="0 0 22 22">
+              <path
+                id="pause"
+                fill="#2E3D4E"
+                d="M.293.293a1 1 0 0 1 1.414 0l20 20a1 1 0 0 1-1.414 1.414l-6.825-6.825A1 1 0 0 1 12 14v-.586l-2-2V20a1 1 0 0 1-2 0V9.414l-2-2V16a1 1 0 0 1-2 0V5.414L.293 1.707a1 1 0 0 1 0-1.414M1 8a1 1 0 0 1 1 1v3a1 1 0 0 1-2 0V9a1 1 0 0 1 1-1M21 8a1 1 0 0 1 1 1v3a1 1 0 1 1-2 0V9a1 1 0 0 1 1-1M17 3a1 1 0 0 1 1 1v7.35a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1M13 6a1 1 0 0 1 1 1v.35a1 1 0 0 1-2 0V7a1 1 0 0 1 1-1M9 1a1 1 0 0 1 1 1v1.35a1 1 0 0 1-2 0V2a1 1 0 0 1 1-1"
+              />
+              <defs>
+                <path
+                  id="lecture"
+                  d="M9 0a1 1 0 0 1 1 1v18a1 1 0 1 1-2 0V1a1 1 0 0 1 1-1M17 2a1 1 0 0 1 1 1v13a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1M5 3a1 1 0 0 1 1 1v11a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1M13 5a1 1 0 0 1 1 1v7a1 1 0 1 1-2 0V6a1 1 0 0 1 1-1M1 7a1 1 0 0 1 1 1v3a1 1 0 1 1-2 0V8a1 1 0 0 1 1-1M21 7a1 1 0 0 1 1 1v3a1 1 0 1 1-2 0V8a1 1 0 0 1 1-1"
+                />
+              </defs>
+            </svg>
+          </a>
           <audio id="musique" src="./src/assets/audio/Aviary Main St.mp3" loop></audio>
         </div>
       </div>
@@ -148,7 +162,7 @@
             <div
               class="absolute bottom-5 left-5 right-5 rounded-xl border border-white/30 bg-white/20 p-5 text-white backdrop-blur-xl"
             >
-              <p class="font-display text-3xl">Suivez la lumière.</p>
+              <p class="font-display text-3xl">Suivez la lumière</p>
               <p class="font-sans text-sm opacity-90">
                 Chaque étoile raconte une histoire.
               </p>
@@ -467,7 +481,7 @@
             </p>
 
             <h2 class="font-display text-6xl md:text-7xl">
-              Suivez les étoiles.
+              Suivez les étoiles
             </h2>
 
             <p class="font-sans opacity-90">
