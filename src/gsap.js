@@ -4,6 +4,7 @@ import { MorphSVGPlugin } from "gsap/MorphSVGPlugin";
 
 gsap.registerPlugin(ScrollTrigger);
 gsap.registerPlugin(MorphSVGPlugin);
+let play = true;
 
 export function gsapAnimations() {
   // index.html
@@ -12,10 +13,8 @@ export function gsapAnimations() {
 
   // contact.html
 
+  // all
 
-
-
-  
   // État de la musique
   let play = true;
 
