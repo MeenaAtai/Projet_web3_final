@@ -37,20 +37,9 @@ export function gsapAnimations() {
     },
   );
   // index.html
-  gsap.set("#info1, #info2, #info3", {
-    autoAlpha: 0,
-  });
 
-let info = gsap.timeline ({
-  scrollTrigger: {
-    trigger: "#info",
-    start: "top top",
-    
-    pin: true,
-    scrub: 1,
-    markers: true,
-  }
-});
+  
+
   // jeu.html
   // État initial : zones invisibles et légèrement décalées - Animations des royaumes
   gsap.set(".zone1, .zone2, .zone3, .zone4, .zone5, .zone6, .zone7", {
