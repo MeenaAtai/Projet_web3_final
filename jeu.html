@@ -14,7 +14,7 @@
     <!-- header -->
     <header class="sticky top-0 z-30">
       <!-- navbar -->
-      <div class="navbar shadow-sm bg-base-300/50 backdrop-blur" >
+      <div class="navbar shadow-sm bg-base-300/50 glass" >
         <div class="navbar-start">
           <div class="dropdown">
             <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -151,9 +151,9 @@
             </div>
           </div>
 
-          <div class="relative">
-            <img
-              src="./src/assets/images/0_Home001 (1).webp"
+          <div id="imgHome" class="relative">
+            <img 
+              src="./src/assets/images/0_Home001.webp"
               alt="Paysage céleste de Sky"
               class="aspect-4/5 w-full rounded-2xl object-cover shadow-xl"
               loading="lazy"
@@ -387,14 +387,14 @@
           </div>
 
           <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <div
+            <div id="commande1"
               class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
             >
               <div class="mb-5 flex items-center gap-3">
-                <kbd class="kbd kbd-lg">W</kbd>
-                <kbd class="kbd kbd-lg">A</kbd>
-                <kbd class="kbd kbd-lg">S</kbd>
-                <kbd class="kbd kbd-lg">D</kbd>
+                <kbd id="kbd1" class="kbd kbd-lg glass">W</kbd>
+                <kbd id="kbd2" class="kbd kbd2 kbd-lg glass">A</kbd>
+                <kbd id="kbd3" class="kbd kbd3 kbd-lg glass">S</kbd>
+                <kbd id="kbd4" class="kbd kbd4 kbd-lg glass">D</kbd>
               </div>
               <h3 class="font-display text-2xl">Déplacement</h3>
               <p class="mt-2 font-sans text-sm opacity-70">
@@ -402,11 +402,11 @@
               </p>
             </div>
 
-            <div
+            <div id="commande2"
               class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
             >
               <div class="mb-5">
-                <kbd class="kbd kbd-lg">ESPACE</kbd>
+                <kbd id="kbd5" class="kbd kbd-lg glass">ESPACE</kbd>
               </div>
               <h3 class="font-display text-2xl">Saut et vol</h3>
               <p class="mt-2 font-sans text-sm opacity-70">
@@ -414,11 +414,11 @@
               </p>
             </div>
 
-            <div
+            <div id="commande3"
               class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
             >
               <div class="mb-5">
-                <kbd class="kbd kbd-lg">E</kbd>
+                <kbd id="kbd6" class="kbd kbd-lg glass">E</kbd>
               </div>
               <h3 class="font-display text-2xl">Interaction</h3>
               <p class="mt-2 font-sans text-sm opacity-70">
@@ -426,11 +426,11 @@
               </p>
             </div>
 
-            <div
+            <div id="commande4"
               class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
             >
               <div class="mb-5">
-                <kbd class="kbd kbd-lg">C</kbd>
+                <kbd id="kbd7" class="kbd kbd-lg glass">C</kbd>
               </div>
               <h3 class="font-display text-2xl">Appel</h3>
               <p class="mt-2 font-sans text-sm opacity-70">
@@ -438,11 +438,11 @@
               </p>
             </div>
 
-            <div
+            <div id="commande5"
               class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
             >
               <div class="mb-5">
-                <kbd class="kbd kbd-lg">ESC</kbd>
+                <kbd id="kbd8" class="kbd kbd-lg glass">ESC</kbd>
               </div>
               <h3 class="font-display text-2xl">Menu</h3>
               <p class="mt-2 font-sans text-sm opacity-70">
@@ -450,11 +450,11 @@
               </p>
             </div>
 
-            <div
+            <div id="commande6"
               class="rounded-2xl border border-base-content/10 bg-base-200/60 p-7 backdrop-blur-xl"
             >
               <div class="mb-5">
-                <kbd class="kbd kbd-lg">SOURIS</kbd>
+                <kbd id="kbd9" class="kbd kbd-lg glass">SOURIS</kbd>
               </div>
               <h3 class="font-display text-2xl">Caméra</h3>
               <p class="mt-2 font-sans text-sm opacity-70">
@@ -489,7 +489,7 @@
               que vous.
             </p>
 
-            <a href="index.html" class="btn btn-primary rounded-full px-8">
+            <a href="index.html" class="btn btn-primary rounded-full px-8 ">
               Retour à l'accueil
             </a>
           </div>
