@@ -8,10 +8,11 @@ gsap.registerPlugin(MorphSVGPlugin);
 gsap.registerPlugin(SplitText);
 
 export function gsapAnimations() {
-  // index.html
-const el = document.querySelectorAll(".texte");
+  // index.html et Jeu.html
+  const el = document.querySelectorAll(".texte");
 
   const s = new SplitText(el, {
+    // Animation SplitText
     type: "lines,words",
     linesClass: "ts-line",
   });
@@ -35,8 +36,21 @@ const el = document.querySelectorAll(".texte");
       stagger: 0.04,
     },
   );
+  // index.html
+  gsap.set("#info1, #info2, #info3", {
+    autoAlpha: 0,
+  });
 
-
+let info = gsap.timeline ({
+  scrollTrigger: {
+    trigger: "#info",
+    start: "top top",
+    
+    pin: true,
+    scrub: 1,
+    markers: true,
+  }
+});
   // jeu.html
   // État initial : zones invisibles et légèrement décalées - Animations des royaumes
   gsap.set(".zone1, .zone2, .zone3, .zone4, .zone5, .zone6, .zone7", {
@@ -52,7 +66,6 @@ const el = document.querySelectorAll(".texte");
       start: "top 80%",
       end: "bottom 20%",
       toggleActions: "play none none reverse",
-      markers: true,
     },
   });
 
@@ -94,8 +107,6 @@ const el = document.querySelectorAll(".texte");
     { autoAlpha: 1, scale: 1, y: 0, duration: 0.6, ease: "back.out(1.7)" },
     "-=0.3",
   );
-
-  // contact.html
 
   // all
   // État de la musique

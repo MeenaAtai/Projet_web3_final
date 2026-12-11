@@ -1,4 +1,3 @@
-
 import barba from "@barba/core"; // Importe Barba.js pour gérer les transitions entre les pages
 import { gsap } from "gsap"; // Importe GSAP pour créer des animations
 import { ScrollTrigger } from "gsap/ScrollTrigger"; // Importe ScrollTrigger pour gérer les animations liées au défilement
