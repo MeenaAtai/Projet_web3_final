@@ -3,15 +3,16 @@
 @import "@fontsource/nunito-sans/400.css";
 @import "lucide-static/font/lucide.css";
 
-/* DAISYUI THEMES */
-@plugin "daisyui" {
-  themes: light --default, night --prefersdark;
-}
 
 /* FONTS */
 @theme {
   --font-display: "cormorant garamond", serif;
   --font-sans: "Nunito Sans", sans-serif;
+}
+
+/* DAISYUI THEMES */
+@plugin "daisyui" {
+  themes: light --default, night --prefersdark;
 }
 
 /* LIGHT THEME */
