@@ -18,8 +18,6 @@
 /* LIGHT THEME */
 @plugin "daisyui/theme" {
   name: "light";
-  default: true;
-  prefersdark: false;
   color-scheme: "light";
   --color-base-100: #D9ECF8;
   --color-base-200: #B9DDF5;
@@ -54,8 +52,6 @@
 /* NIGHT THEME */
 @plugin "daisyui/theme" {
   name: "night";
-  default: false;
-  prefersdark: true;
   color-scheme: "dark";
   --color-base-100: #151827;
   --color-base-200: #20243A;
