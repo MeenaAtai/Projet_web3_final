@@ -1,6 +1,7 @@
 import emailjs from "@emailjs/browser"
 
 const formulaire = document.querySelector("#formulaire-contact")
+const effetSonore = document.querySelector("#effetSonore"); // Récupère l'effet sonore
 
 if (formulaire) {
   // Initialisation
@@ -28,6 +29,7 @@ if (formulaire) {
         retour.className = "alert alert-success"
         retour.textContent = "Merci ! Votre message a bien été envoyé."
         formulaire.reset()
+        effetSonore.play(); // EFFET SONORE - envoi du formulaire
         // + son, animation 🤷
       })
       .catch(() => {
@@ -40,3 +42,6 @@ if (formulaire) {
       })
   })
 }
+
+
+

@@ -6,7 +6,7 @@ import { gsapAnimations } from "./gsap.js"; // Importe les animations personnali
 gsap.registerPlugin(ScrollTrigger); // Active le plugin ScrollTrigger dans GSAP
 
 
-// MUSIQUE
+// MUSIQUE D'AMBIANCE - navbar
 const musique = document.querySelector("#musique"); // Récupère l'élément audio dans le HTML
 const boutonSon = document.querySelector("#bouton-son"); // Récupère le bouton qui contrôle la musique
 
@@ -110,6 +110,8 @@ barba.init({
 
     // Fonction exécutée après la transition
     after(data) {
+      // Actualise les ScrollTriggers après les nouvelles animations
+      ScrollTrigger.refresh();
 
       // Relance les animations de la nouvelle page
       gsapAnimations();
@@ -117,8 +119,6 @@ barba.init({
       // Relance les vidéos de la nouvelle page
       relancerVideos(data.next.container);
 
-      // Actualise les ScrollTriggers après les nouvelles animations
-      ScrollTrigger.refresh();
     },
   }],
 });
