@@ -14,7 +14,7 @@ export function gsapAnimations() {
   // index.html et Jeu.html 
   const el = document.querySelectorAll(".texte");
 
-  const s = new SplitText(el, { // animtion SplitText du texte
+  const s = new SplitText(el, { // animation SplitText du texte
     // Animation SplitText
     type: "lines,words",
     linesClass: "ts-line",
@@ -61,10 +61,10 @@ export function gsapAnimations() {
     defaults: { ease: "power1.inOut", duration: 0.8 },
 
     scrollTrigger: {
-      trigger: "#lancement",
-      start: "top 75%",
-      end: "+=850",
-      toggleActions: "play none none reverse",
+      trigger: "#lancement", // QUOI : l'élément qui déclenche
+      start: "top 75%", // QUAND : lorsque le haut de #lancement atteint 75% du viewport
+      end: "+=850", // la séquence s'étale sur 850 px de défilement
+      toggleActions: "play none none reverse", // Joue l'animation à l'entrée et la remet à l'envers lorsqu'on quitte la zone en remontant
     }
   });
   info.to("#info1", { opacity: 1, xPercent: 0 });
@@ -90,10 +90,10 @@ export function gsapAnimations() {
   // Timeline
   let royaumes = gsap.timeline({ // animation scrollTrigger des royaumes
     scrollTrigger: {
-      trigger: ".zones",
-      start: "top 80%",
-      end: "bottom 20%",
-      toggleActions: "play none none reverse",
+      trigger: ".zones", // QUOI : l'élément qui déclenche
+      start: "top 80%", // QUAND : lorsque le haut de .zones atteint 80% du viewport
+      end: "bottom 20%", // Termine le déclenchement lorsque le bas de l'élément atteint 20 % de la hauteur du viewport.
+      toggleActions: "play none none reverse", // Joue l'animation à l'entrée et la remet à l'envers lorsqu'on quitte la zone en remontant.
     },
   });
 
@@ -138,33 +138,33 @@ export function gsapAnimations() {
 
   // animation des commandes - Draggable
   Draggable.create("#kbd1, #kbd2, #kbd3, #kbd4 ", {
-    bounds: "#commande1",
-    inertia: true,
+    bounds: "#commande1", // ne sort pas de cette zone
+    inertia: true, // glisse un peu après le lâcher
   });
 
   Draggable.create("#kbd5", {
-    bounds: "#commande2",
-    inertia: true,
+    bounds: "#commande2", // ne sort pas de cette zone
+    inertia: true, // glisse un peu après le lâcher
   });
 
   Draggable.create("#kbd6", {
-    bounds: "#commande3",
-    inertia: true,
+    bounds: "#commande3", // ne sort pas de cette zone
+    inertia: true, // glisse un peu après le lâcher
   });
 
   Draggable.create("#kbd7", {
-    bounds: "#commande4",
-    inertia: true,
+    bounds: "#commande4", // ne sort pas de cette zone
+    inertia: true, // glisse un peu après le lâcher
   });
   
   Draggable.create("#kbd8", {
-    bounds: "#commande5",
-    inertia: true,
+    bounds: "#commande5", // ne sort pas de cette zone
+    inertia: true, // glisse un peu après le lâcher
   });
 
   Draggable.create("#kbd9", {
-    bounds: "#commande6",
-    inertia: true,
+    bounds: "#commande6", // ne sort pas de cette zone
+    inertia: true, // glisse un peu après le lâcher
   });
 
 
